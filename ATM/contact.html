@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us | MB Enterprises</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+h1, h2, h3 {
+    margin: 0 0 10px;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* ===== NAVBAR ===== */
+.site-header {
+    background: #002B5B;
+    padding: 15px 30px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: #25D366;
+}
+
+.nav-btn {
+    background: #25D366;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: linear-gradient(135deg, #002B5B, #001F3F);
+    color: white;
+    padding: 80px 20px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* ===== CONTACT CARDS ===== */
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #25D366;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* ===== FORM ===== */
+.form-section {
+    background: white;
+    max-width: 700px;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+}
+
+input, textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #002B5B;
+}
+
+button {
+    padding: 14px;
+    border: none;
+    background: #002B5B;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #001F3F;
+}
+
+.success-message {
+    color: green;
+    font-weight: bold;
+}
+
+/* ===== EXTRA SECTIONS ===== */
+.extra-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.extra-section li {
+    padding: 6px 0;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #002B5B;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="site-header">
+    <nav class="nav-container">
+        <div class="logo">
+            <a href="/">
+                <img src="../PIC/atmpng.jpeg" alt="MB Enterprises Logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="./ATM/atm-terminals.html">ATM Terminals</a></li>
+            <li><a href="./ATM/services.html">Our Services</a></li>
+            <li><a href="./ATM/franchise.html">Franchise Model</a></li>
+            <li><a href="./ATM/security.html">Security & Compliance</a></li>
+            <li><a href="./ATM/contact.html" class="nav-btn">Start Enquiry</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<header class="hero">
+    <h1>Contact MB Enterprises</h1>
+    <p>Your Trusted ATM Solutions Partner</p>
+</header>
+
+<!-- CONTACT INFO -->
+<section class="contact-info">
+    <div class="card">
+        <h3>📞 Call Us</h3>
+        <p>+1 469-233-2879</p>
+    </div>
+
+    <div class="card">
+        <h3>💬 WhatsApp</h3>
+        <a href="https://wa.me/14692332879" target="_blank" class="btn">
+            Chat on WhatsApp
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>📧 Email</h3>
+        <p>Hasanabbas99@live.com</p>
+    </div>
+
+    <div class="card">
+        <h3>📍 Office Address</h3>
+        <p>
+            105 Leadville Way, McKinney, TX 75071<br>
+            9607 Walnut St, Dallas, TX 75243
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="form-section">
+    <h2>Send Us a Message</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="phone" placeholder="Phone Number">
+        <textarea id="message" placeholder="Your Message" rows="5"></textarea>
+        <button type="submit">Submit Enquiry</button>
+        <div class="success-message" id="successMsg"></div>
+    </form>
+</section>
+
+<!-- EXTRA DETAILS -->
+<section class="extra-section">
+    <h2>Free ATM Placement</h2>
+    <p>We install ATM at your location at no cost. You earn commission on every transaction.</p>
+</section>
+
+<section class="extra-section">
+    <h2>Maintenance & Support</h2>
+    <ul>
+        <li>24/7 technical support</li>
+        <li>Cash loading service</li>
+        <li>Software updates</li>
+        <li>Security monitoring</li>
+    </ul>
+</section>
+
+<section class="extra-section">
+    <h2>Why Choose Us?</h2>
+    <ul>
+        <li>Trusted and reliable service</li>
+        <li>Quick installation</li>
+        <li>Secure transactions</li>
+        <li>Professional support team</li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 MB Enterprises | Secure • Trusted • Professional
+</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+    let message = document.getElementById("message").value;
+
+    let whatsappNumber = "14692332879";
+    let emailAddress = "Hasanabbas99@live.com";
+
+    let text =
+        "New ATM Enquiry:%0A%0A" +
+        "Name: " + name + "%0A" +
+        "Email: " + email + "%0A" +
+        "Phone: " + phone + "%0A" +
+        "Message: " + message;
+
+    window.open("https://wa.me/" + whatsappNumber + "?text=" + text, "_blank");
+
+    window.location.href =
+        "mailto:" + emailAddress +
+        "?subject=New ATM Enquiry&body=" + text;
+
+    document.getElementById("successMsg").innerText =
+        "Thank you! Our team will contact you shortly.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
